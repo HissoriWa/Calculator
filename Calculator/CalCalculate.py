@@ -311,10 +311,10 @@ def spike_hispoints(spike_str):
 	for i in range(0, len(spike_list), 2):
 		x, y = 16 * float(spike_list[i]), 16 * float(spike_list[i+1])
 		hitpoints.extend([
-			(x+3.1, y), (x+12.9, y), 
-			(x+0.1, y+4.0), (x+3.1, y+4.0), (x+12.9, y+4.0), (x+15.9, y+4.0),
-			(x+0.1, y+12.0), (x+6.1, y+12.0), (x+12.0, y+12.0), (x+15.9, y+12.0),
-			(x+6.0, y+16.0), (x+12.0, y+16.0)
+			(x+3.1, y+16.0), (x+12.9, y+16.0), 
+			(x+0.1, y+12.0), (x+15.9, y+12.0),
+			(x+0.1, y+4.0), (x+15.9, y+4.0),
+			(x+6.0, y), (x+10.0, y)
 			])
 	return hitpoints
 
