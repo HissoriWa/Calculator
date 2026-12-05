@@ -462,7 +462,7 @@ st.image(st.session_state.background)
 if st.button('his'):
     t = ''
     for x in st.session_state.poshis:
-        t += str(x)
+        t += str(x) + ' '
     st.write(t)
 st.write(st.session_state.df)
 
